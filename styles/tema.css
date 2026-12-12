@@ -146,3 +146,84 @@
     opacity: 0.2;
   }
 }
+
+/* ===== PASE (boletos digitales): boleto art déco de Nueva Orleans. Solo aparece cuando el link trae ?id=CODIGO ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase {
+  width: min(100% - 2.5rem, 300px);
+  margin: 1.5rem auto 2.5rem;
+  text-align: center;
+}
+.pase * {
+  box-sizing: border-box;
+}
+.pase p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.pase .pase-nombre {
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase {
+  filter: drop-shadow(0 12px 18px rgba(31, 74, 48, 0.4));
+}
+/* Esquinas escalonadas art déco */
+.pase-tarjeta {
+  padding: 1.6rem 1.6rem 2.2rem;
+  background: #1f4a30;
+  clip-path: polygon(
+    16px 0, calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px,
+    100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px),
+    calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%, 16px 100%, 16px calc(100% - 8px),
+    8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px), 0 16px, 8px 16px, 8px 8px, 16px 8px
+  );
+}
+/* Abanico de rayos dorados */
+.pase-tarjeta::before {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 75px;
+  margin: 0 auto 1rem;
+  border-radius: 75px 75px 0 0;
+  border-bottom: 2px solid var(--t-acento);
+  background: repeating-conic-gradient(from -91deg at 50% 100%, var(--t-acento) 0 2deg, transparent 2deg 12deg);
+}
+.pase .pase-titulo {
+  font-family: var(--t-font-titulo);
+  font-size: 1.8rem;
+  line-height: 1.2;
+  color: var(--t-acento);
+}
+.pase .pase-reservado {
+  margin-top: 1rem;
+  font-family: var(--t-font-texto);
+  font-size: 1.1rem;
+  color: #fdf6dc;
+}
+.pase .pase-nombre {
+  font-family: var(--t-font-script);
+  font-size: 2.5rem;
+  color: #fff;
+}
+.pase .pase-lugares {
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 4px double var(--t-acento);
+  font-family: var(--t-font-texto);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fdf6dc;
+}
+/* Con el pase la hoja crece y su orilla quemada se estira: el fondo siguiente sube más para no dejar hueco */
+.section-galeria:has(.pase:not([hidden])) + .section-message {
+  margin-top: -120px;
+  padding-top: calc(3rem + 70px);
+}
