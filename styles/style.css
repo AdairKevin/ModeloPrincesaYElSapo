@@ -869,64 +869,11 @@
 /* -----------------------
           FOOTER
   --------------------------*/
-.footer-mirai {
-  position: relative;
-  padding: 2rem 1rem;
+footer {
   background: #0f0f0f;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  align-items: center;
-}
-
-.footer-mirai::before {
-  content: "";
-  width: 60px;
-  height: 1px;
-  background: rgba(255, 255, 255, 0.15);
-  margin-bottom: 0.5rem;
-}
-
-.footer-mirai p {
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.419);
-  margin: 0;
-}
-
-.footer-mirai span {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  color: rgba(255, 255, 255, 0.45);
-}
-
-.footer-mirai a {
-  color: #c9a44c;
-  text-decoration: line;
-  font-size: 0.9rem;
-  font-style: italic;
-  transition: all 0.3s ease;
-}
-
-.footer-mirai {
-  color: var(--gold-elegant, #fffffe);
-  letter-spacing: 0.5px;
-}
-
-@media (max-width: 768px) {
-  .footer-mirai {
-    padding: 1.8rem 1rem;
-  }
-
-  .footer-mirai span {
-    font-size: 0.7rem;
-    letter-spacing: 2px;
-  }
-
-  .footer-mirai a {
-    font-size: 0.85rem;
-  }
+  color: rgba(255, 255, 255, 0.8);
+  --pie-titulo: var(--font-subtitulos);
+  --pie-acento: var(--gold-elegant, #c9a44c);
 }
 
 .img-separador {

@@ -1,24 +1,24 @@
 {
   "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Para ocultar una sección pon su clave en false (ejemplo: \"instagram\": false) o agrega \"mostrar\": false dentro de ella para conservar sus textos. Los textos aceptan <br /> para saltos de línea. La fecha de evento.inicio la usan la cuenta regresiva y el calendario.",
   "pagina": {
-    "titulo": "Invitacion Arianny Aishlyn"
+    "titulo": "Mis XV Valentina · Princesa Encantada"
   },
   "evento": {
-    "inicio": "2026-10-10T16:00",
+    "inicio": "2027-03-20T16:00",
     "duracionHoras": 6,
-    "tituloCalendario": "XV años de Arianny Aishlyn",
-    "lugarCalendario": "Lugar del evento"
+    "tituloCalendario": "XV años de Valentina",
+    "lugarCalendario": "Jardín del Lago"
   },
   "sobre": {
     "tooltip": "Da click",
     "carta": "Estás invitado",
-    "cartaNombre": "Arianny Aishlyn"
+    "cartaNombre": "Valentina"
   },
   "portada": {
     "foto": "./assets/img/fondoS.jpg",
     "fotoAlt": "photo",
     "titulo": "Mis XV",
-    "nombre": "Arianny Aishlyn"
+    "nombre": "Valentina"
   },
   "musica": {
     "imagen": "./assets/img/tiana.png",
@@ -55,25 +55,25 @@
     },
     "saludo": "APRECIABLES FAMILIARES Y AMIGOS <br />CON GRAN ALEGRÍA Y EL CORAZÓN LLENO DE ILUSIÓN DESEAMOS COMPARTIR CON USTEDES UNA NOCHE MÁGICA",
     "padres": [
-      "Crystal Ordaz Hernández y",
-      "Sergio Rendón Galván"
+      "Mariana Rosas Ortega y",
+      "Ricardo Montiel Vega"
     ],
     "frase": "tienen el honor de invitarles a formar parte de una velada encantada, donde celebraremos la llegada de un nuevo capítulo lleno de sueños, luz y momentos inolvidables junto a nuestros seres más queridos.",
     "fraseTitulo": "Con motivo de los XV años <br />de su amada hija",
-    "nombre": "Arianny Aishlyn",
-    "apellidos": "Rendon Ordaz",
+    "nombre": "Valentina",
+    "apellidos": "Montiel Rosas",
     "padrinos": [
       {
         "titulo": "Acompañada por sus madrinas",
         "nombres": [
-          "Susana Rendón Galván y <br />Dania Ortiz Ramos"
+          "Isabel Ruiz Navarro y <br />Laura Méndez Ibarra"
         ]
       }
     ],
     "fechaTexto": "tendrán el placer de recibirles en una noche de ensueño el día",
     "fecha": {
       "dia": "SÁBADO",
-      "fecha": "10/10/2026",
+      "fecha": "20/03/2027",
       "hora": "a las 16:00 hrs"
     }
   },
@@ -93,14 +93,14 @@
     "ceremonia": {
       "titulo": "Ceremonia",
       "hora": "16:00 hrs",
-      "lugar": "Parroquia de nuestra señora del refugio <br />Calle Pte. 15 Manzana 033, San Miguel Xico, 56613 Valle de Chalco Solidaridad, Méx.",
+      "lugar": "Parroquia de San José <br />Av. de la Paz 100, Col. Centro",
       "mapa": "#",
       "boton": "VER UBICACIÓN"
     },
     "recepcion": {
       "titulo": "Recepción",
       "hora": "Terminando la ceremonia",
-      "lugar": "Poniente 22 mnz 40 lt 29 san Miguel xico 3 sección",
+      "lugar": "Jardín del Lago, Calle de los Olivos 25, Col. Jardines",
       "mapa": "#",
       "boton": "VER UBICACIÓN"
     }
@@ -169,17 +169,21 @@
     "whatsapp": "",
     "mensajeWhatsapp": {
       "saludo": "¡Hola! Soy",
-      "asiste": "Confirmo mi asistencia a XV años de Arianny Aishlyn ✨",
+      "asiste": "Confirmo mi asistencia a XV años de Valentina ✨",
       "asistentes": "Número de asistentes",
-      "noAsiste": "Lamentablemente no podré asistir a XV años de Arianny Aishlyn.",
+      "noAsiste": "Lamentablemente no podré asistir a XV años de Valentina.",
       "mensaje": "Mensaje"
     }
   },
   "footer": {
-    "texto": "Diseñado por",
-    "marca": "Mirai",
-    "promo": "Si esta invitación te inspiró, tenemos algo especial para ti.",
-    "boton": "CLICK AQUI PARA MÁS INFORMACIÓN",
-    "link": "https://www.facebook.com/profile.php?id=61568997140138"
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Princesa%20Encantada%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }
