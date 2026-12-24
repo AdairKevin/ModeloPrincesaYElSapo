@@ -1,0 +1,95 @@
+/* MEJORAS: se carga al final y solo afina el diseño (lectura, toque y movimiento). */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:active,
+.place-btn:active {
+  scale: 0.97;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+button:has(> a) {
+  position: relative;
+}
+button > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+:root {
+  --img-overlay-stain-1: none;
+  --img-overlay-stain-2: none;
+}
+.envelope::after {
+  background-image: none;
+}
+.social-section {
+  box-sizing: border-box;
+}
+.envelope-screen.fade-out .envelope {
+  animation-timing-function: ease-out;
+}
+.place-info {
+  flex-direction: column;
+  text-align: center;
+}
+.place-btn, .btn-tema, .confirmar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.invitation-content {
+  overflow-x: clip;
+}
+.date-time .time_txt {
+  font-size: 0.74rem;
+  letter-spacing: 0;
+}
+.date-time {
+  gap: 0.6rem;
+}
+.calendario-grid {
+  font-size: 0.95rem;
+}
+.calendario-grid .dia-semana {
+  font-size: 0.75rem;
+}
+.rsvp-form label {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+.rsvp-form input, .rsvp-form textarea {
+  font-size: 16px;
+}
+.btn-tema {
+  font-size: 0.8rem;
+}
+.btn-tema.secundario {
+  border: 1.5px solid var(--t-primario);
+}
+.instagram-user {
+  color: var(--t-primario);
+}
+.confirmar a {
+  font-size: 0.8rem;
+}
+.song-title {
+  color: #7a5f12;
+}
+.cronograma .hora {
+  -webkit-text-stroke: 0.6px currentColor;
+}

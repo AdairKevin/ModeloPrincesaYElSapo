@@ -21,7 +21,7 @@
     "nombre": "Valentina"
   },
   "musica": {
-    "imagen": "./assets/img/tiana.png",
+    "imagen": "./assets/img/tiana.webp",
     "cancion": "Ma Belle Evangeline",
     "artista": "",
     "archivo": "./assets/music/Ma Belle Evangeline - Letra Latino.mp3",
@@ -48,7 +48,7 @@
   },
   "invitacion": {
     "encabezado": {
-      "imagen": "./assets/img/sapo.png",
+      "imagen": "./assets/img/sapo.webp",
       "anchoImagen": "150px",
       "titulo": "El Baile Real",
       "subtitulo": "Una Noche Inolvidable"
@@ -94,14 +94,14 @@
       "titulo": "Ceremonia",
       "hora": "16:00 hrs",
       "lugar": "Parroquia de San José <br />Av. de la Paz 100, Col. Centro",
-      "mapa": "#",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20de%20San%20Jos%C3%A9%2C%20Av.%20de%20la%20Paz%20100",
       "boton": "VER UBICACIÓN"
     },
     "recepcion": {
       "titulo": "Recepción",
       "hora": "Terminando la ceremonia",
       "lugar": "Jardín del Lago, Calle de los Olivos 25, Col. Jardines",
-      "mapa": "#",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20del%20Lago%2C%20Calle%20de%20los%20Olivos%2025",
       "boton": "VER UBICACIÓN"
     }
   },
@@ -137,9 +137,9 @@
   "instagram": {
     "titulo": "Captura el momento",
     "texto": "Esta noche en el bayou merece quedarse para siempre. Comparte tus fotos y etiqueta a la princesa del Baile Real.",
-    "usuario": "@usuario",
+    "usuario": "@valentina.xv",
     "hashtag": "#MisXV",
-    "link": "#",
+    "link": "https://www.instagram.com/",
     "boton": "Etiquetar en Instagram"
   },
   "vestimenta": {
